@@ -1,0 +1,10 @@
+export { default as boxCube } from './box-cube.svg';
+export { default as health } from './health.svg';
+export { default as food } from './food.svg';
+export { default as water } from './water.svg';
+export { default as file } from './file.svg';
+export { default as laptop } from './laptop.svg';
+export { default as daughters } from './daughters.svg';
+export { default as child } from './child.svg';
+export { default as disaster } from './disaster.svg';
+export { default as selectCursor } from './select-cursor.svg';
